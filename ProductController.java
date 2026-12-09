@@ -1,4 +1,4 @@
-package mundia.amine.pratique_3_app_web_jee.web;
+package mundia.marouane.pratique_3_app_web_jee.web;
 
 import jakarta.servlet.http.HttpSession;
 import jakarta.validation.Valid;
