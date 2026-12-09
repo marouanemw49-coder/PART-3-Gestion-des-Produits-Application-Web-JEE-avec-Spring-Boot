@@ -1,4 +1,4 @@
-package mundia.amine.pratique_3_app_web_jee.entities;
+package mundia.marouane.pratique_3_app_web_jee.entities;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
