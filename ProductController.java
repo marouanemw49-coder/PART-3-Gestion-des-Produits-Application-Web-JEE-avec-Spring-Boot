@@ -2,8 +2,8 @@ package mundia.marouane.pratique_3_app_web_jee.web;
 
 import jakarta.servlet.http.HttpSession;
 import jakarta.validation.Valid;
-import mundia.amine.pratique_3_app_web_jee.entities.Product;
-import mundia.amine.pratique_3_app_web_jee.repository.ProductRepository;
+import mundia.marouane.pratique_3_app_web_jee.entities.Product;
+import mundia.marouane.pratique_3_app_web_jee.repository.ProductRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
