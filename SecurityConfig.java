@@ -1,4 +1,4 @@
-package mundia.amine.pratique_3_app_web_jee.security;
+package mundia.marouane.pratique_3_app_web_jee.security;
 
 import org.springframework.boot.security.autoconfigure.web.servlet.PathRequest;
 import org.springframework.context.annotation.Bean;
