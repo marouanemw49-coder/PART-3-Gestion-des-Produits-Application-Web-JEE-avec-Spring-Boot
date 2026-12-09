@@ -1,7 +1,7 @@
-package mundia.amine.pratique_3_app_web_jee;
+package mundia.marouane.pratique_3_app_web_jee;
 
-import mundia.amine.pratique_3_app_web_jee.entities.Product;
-import mundia.amine.pratique_3_app_web_jee.repository.ProductRepository;
+import mundia.marouane.pratique_3_app_web_jee.entities.Product;
+import mundia.marouane.pratique_3_app_web_jee.repository.ProductRepository;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
